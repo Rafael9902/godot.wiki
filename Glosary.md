@@ -18,3 +18,14 @@ Godot have 3 workspaces:
 - Script Workspace(ctrl+f3)
 
 ## Physics
+### Collision
+Is the shock or intersect between 2 objects in movement, when it happen we call it collision detection, in this detection we want a response, we want an object to do something, it's called **collision response/resolution**, so, in order to add physics to our objects we used **Physics Bodies**, like RigidBody2D.
+
+Each phisic body have different behaviours, and needs a collision shape for doing collisions
+
+
+## Instancing
+When we use a scene inside another scene, so a scene can be used like a blueprint 
+
+## Draw order
+Is the order that the nodes are rendered to the screen, so with this order we ensure that the nodes are rendered just like we want, so we need a property call z-index, that control the render order, a higher index will display in front of others
