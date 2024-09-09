@@ -16,3 +16,5 @@ Godot have 3 workspaces:
 - 3D Workspace(ctrl+f1)
 - 2D Workspace(ctrl+f2)
 - Script Workspace(ctrl+f3)
+
+## Physics
